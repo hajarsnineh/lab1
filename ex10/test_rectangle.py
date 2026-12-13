@@ -11,4 +11,3 @@ try:
     rect.aire(-1)
 except ValueError as e:
     print(e)
-

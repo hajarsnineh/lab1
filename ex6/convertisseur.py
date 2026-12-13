@@ -19,3 +19,4 @@ class Convertisseur:
     def depuis_dh(cls, dirhams: float) -> float:
         """Convertit des dirhams en euros."""
         return dirhams / cls.taux_eur_dh
+
